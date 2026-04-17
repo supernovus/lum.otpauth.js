@@ -1,0 +1,33 @@
+{
+  "name": "@lumjs/otpauth",
+  "version": "1.0.0",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js",
+      "types": "./types/auto/index.d.ts"
+    },
+    "./package.json": "./package.json"
+  },
+  "dependencies": {
+    "@lumjs/core": "^1.38.8",
+    "@lumjs/encode": "^2.6.1",
+    "html5-qrcode": "^2.3.8",
+    "kjua": "^0.10.0",
+    "protobufjs": "^8.0.1"
+  },
+  "devDependencies": {
+    "@jsdoc/salty": "^0.2.12",
+    "protobufjs-cli": "^2.0.1"
+  },
+  "scripts": {
+    "build-proto": "pbjs -t static-module -w commonjs -o ./lib/proto/otpauth_migrate.cjs ./src/otpauth_migrate.proto",
+    "build-proto-type": "pbts -o ./lib/proto/otpauth_migrate.d.ts ./lib/proto/otpauth_migrate.cjs",
+    "build-types": "npx -p typescript tsc"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/supernovus/lum.otpauth.js.git"
+  },
+  "license": "MIT"
+}

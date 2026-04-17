@@ -1,0 +1,11 @@
+{
+  "include": ["lib/*.js", "lib/qr/*.js"],
+  "compilerOptions": {
+    "allowJs": true,
+    "declaration": true,
+    "emitDeclarationOnly": true,
+    "rootDir": "./lib",
+    "outDir": "./types/auto",
+    "declarationMap": true
+  }
+}
