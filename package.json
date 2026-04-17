@@ -22,7 +22,6 @@
   },
   "scripts": {
     "build-proto": "pbjs -t static-module -w commonjs -o ./lib/proto/otpauth_migrate.cjs ./src/otpauth_migrate.proto",
-    "build-proto-type": "pbts -o ./lib/proto/otpauth_migrate.d.ts ./lib/proto/otpauth_migrate.cjs",
     "build-types": "npx -p typescript tsc"
   },
   "repository": {

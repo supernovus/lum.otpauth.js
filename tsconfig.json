@@ -1,5 +1,5 @@
 {
-  "include": ["lib/*.js", "lib/qr/*.js"],
+  "include": ["lib"],
   "compilerOptions": {
     "allowJs": true,
     "declaration": true,
