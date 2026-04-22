@@ -11,6 +11,17 @@ exporting data from app to app. It is also usually in the form of a QR code.
 The classes from this package are designed to be able to be integrated
 with the TOTP and/or HOTP algorithms from the [@lumjs/encode] package.
 
+## Exports
+
+The default module provides the core functionality of the package.
+
+- `OTPAuth` : A class for working with `otpauth://` URLs.
+- `OTPAuthMigration` : A class for working with `otpauth-migration://` URLs.
+- `MigrationPayload` : An auto-generated [protobuf] data class.
+  This is used by `OTPAuthMigration` when parsing the URL data.
+  I'm not sure if this would ever actually be needed by outside code,
+  but am exporting it just in case.
+
 ## Official URLs
 
 This library can be found in two places:
@@ -27,4 +38,4 @@ Timothy Totten <2010@totten.ca>
 [MIT](https://spdx.org/licenses/MIT.html)
 
 [@lumjs/encode]: https://github.com/supernovus/lum.encode.js
-
+[protobuf]: https://github.com/protobufjs/protobuf.js

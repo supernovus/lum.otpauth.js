@@ -12,8 +12,6 @@
   "dependencies": {
     "@lumjs/core": "^1.38.8",
     "@lumjs/encode": "^2.6.1",
-    "html5-qrcode": "^2.3.8",
-    "kjua": "^0.10.0",
     "protobufjs": "^8.0.1"
   },
   "devDependencies": {
