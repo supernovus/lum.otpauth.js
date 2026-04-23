@@ -10,7 +10,6 @@
     "./package.json": "./package.json"
   },
   "dependencies": {
-    "@lumjs/core": "^1.38.8",
     "@lumjs/encode": "^2.6.1",
     "protobufjs": "^8.0.1"
   },
